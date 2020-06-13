@@ -1,4 +1,5 @@
 ## Deterministic Finite State Automaton
+
 ``` cs 
 public static DFSA CreateInstance(string filename) 
 ``` 
@@ -97,7 +98,6 @@ public bool isΣ(int? startState, char? symbol)
 
 ## Transitions Map
 
-
 ``` cs 
 public int this[int i, char c] 
 ``` 
@@ -110,7 +110,29 @@ public override string ToString()
 ``` 
 > Returns `string` representation of TransitionsMap (All its Transitions).
 
+***
 
+## Token
+
+
+``` cs 
+public Token(int tokenId, string value) 
+``` 
+> Token public constructor.
+- Checks for Tokens that could not be described in TokenTypes Enum.
+- Checks if the token has an accepted `final state != 0`.
+
+
+``` cs 
+public bool Accepted()
+``` 
+> Returns `bool` indicating whether the Token is accepted or not, based on the calculation in the constructor.
+
+
+``` cs 
+public override string ToString() 
+``` 
+> Returns `string` representation of Token.
 
 
 
