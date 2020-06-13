@@ -93,8 +93,22 @@ public bool isΣ(int? startState, char? symbol)
 ``` 
 > Returns `bool`, whether the current Transition is the one the being looked for. (call in `TransitionsMap [] operator`) 
 
+***
+
+## Transitions Map
 
 
+``` cs 
+public int this[int i, char c] 
+``` 
+> The Transition function, returns the next or final state from the given `i` state and `c` symbol, `-1` if no match is found.
+- Returns `int` `nextstate`, `-1` if no next state was found.
+
+
+``` cs 
+public override string ToString() 
+``` 
+> Returns `string` representation of TransitionsMap (All its Transitions).
 
 
 
