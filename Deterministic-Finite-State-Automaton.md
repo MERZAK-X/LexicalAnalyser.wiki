@@ -27,7 +27,7 @@ Language keywords separated by space
 Transitions {StartState Symbol EndState} [From 8th line to the end of the file]
 Comments {# Comment} [Starting from line 8]
 ```
-#### Example :
+#### Examples :
 
 - [Simple Language Automaton](https://github.com/MERZAK-X/LexicalAnalyser/blob/master/lib/examples/SimpleLanguageAutomaton.test) : Automaton file example
 
