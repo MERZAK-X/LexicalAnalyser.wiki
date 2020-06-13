@@ -59,3 +59,45 @@ public override string ToString()
 > Returns all the Automaton's info as `String`.
 - Returns `string` representation of Automaton.
 
+***
+
+## Transition
+
+``` cs 
+public Transition(int startState, char symbol, int endState) 
+``` 
+> Transition public constructor.
+
+
+``` cs 
+public override string ToString() 
+``` 
+> Returns `string` representation of Transition.
+
+
+``` cs 
+public bool Equals(Transition other) 
+``` 
+> Returns `bool` whether `this` & `other` Transitions are equal.
+
+
+``` cs 
+public int σ(int? startState, char? symbol) 
+``` 
+> The Transition function.
+- Returns `int` `nextstate`, `-1` if no next state was found.
+
+
+``` cs 
+public bool isΣ(int? startState, char? symbol) 
+``` 
+> Returns `bool`, whether the current Transition is the one the being looked for. (call in `TransitionsMap [] operator`) 
+
+
+
+
+
+
+
+
+
