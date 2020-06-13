@@ -1,7 +1,5 @@
-<br>
 
 ## Deterministic Finite State Automaton
-<br>
 
 ``` cs 
 public static DFSA CreateInstance(string filename) 
@@ -70,8 +68,6 @@ public override string ToString()
 
 ## Transition
 
-<br>
-
 ``` cs 
 public Transition(int startState, char symbol, int endState) 
 ``` 
@@ -109,7 +105,6 @@ public bool isΣ(int? startState, char? symbol)
 
 ## Transitions Map : `List<Transition>`
 
-<br>
 
 ``` cs 
 public int this[int i, char c] 
@@ -130,7 +125,6 @@ public override string ToString()
 
 ## Token
 
-<br>
 
 ``` cs 
 public Token(int tokenId, string value) 
@@ -158,7 +152,6 @@ public override string ToString()
 
 ## Tokens List : `List<Token>`
 
-<br>
 
 ``` cs 
 public bool Accepted()
@@ -178,7 +171,6 @@ public override string ToString()
 
 ## Extentions
 
-<br>
 
 ### Transitions Map
 
@@ -186,7 +178,7 @@ public override string ToString()
 public static void AddIfNotExists(this TransitionsMap transitionsMap, Transition transition) 
 ``` 
 > Adds a new Transition to the TransitionsMap if it doesn't already exist.
-
+<br>
 
 ``` cs 
 public static bool Has(this TransitionsMap transitionsMap, Transition transition) 
