@@ -1,6 +1,10 @@
 # LexicalAnalyser
 _Lexical Analyser_ is a program that determines whether a `source code` is accepted by a given `DFSA` **Deterministic Finite State Automaton**. 
 
+## Automaton
+
+> Since **LexicalAnalyser** detects Tokens by their final states, the following final states rule must be respected for automaton's tokens !
+
 **Token**|**FinalState**
 :-----|:-----:
 |ID|1|
