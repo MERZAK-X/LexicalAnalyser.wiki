@@ -36,7 +36,7 @@ Comments {# Comment} [Starting from line 8]
 
 ## Usage
 
-``` bash
+```
 merzak-x@PR3C1S10N:~$ dotnet LexicalAnalyzer.dll "/home/merzak-x/EMSI/C#/Projects/DFA-Analyzer/lib/examples/SimpleLanguageAutomaton.test" "/home/merzak-x/EMSI/C#/Projects/DFA-Analyzer/lib/examples/SourceCode.test"
 
 Automaton [SimpleLanguageAutomaton] : 
