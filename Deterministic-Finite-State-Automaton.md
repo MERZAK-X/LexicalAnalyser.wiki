@@ -1,6 +1,6 @@
 ## Automaton
 
-> Since **LexicalAnalyser** detects Tokens by their final states, the following final states rule must be respected for tokens !
+> Since **LexicalAnalyser** detects Tokens by their final states, the following final states rule must be respected for automaton's tokens !
 
 **Token**|**FinalState**
 :-----|:-----:
