@@ -15,6 +15,9 @@
 
 <br>
 
+![Simple Language Automaton](https://i.imgur.com/OxSj4LL.jpg)
+
+
 ## Automaton's file format
 #### Template :
 ```
