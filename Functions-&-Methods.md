@@ -216,3 +216,10 @@ public static bool Contains(this string @string, IEnumerable<string> predicates)
 > Returns `bool` indicating whether a string contains any of the `predicates`.
 
 <br>
+
+``` cs 
+public static IEnumerable<string> Split(this string word, IEnumerable<string> separators)
+``` 
+> Returns `IEnumerable<string>` containing `subwords` found by splitting the given `word` using the given separators.
+
+<br>
