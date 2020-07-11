@@ -1,6 +1,6 @@
   * [Home](https://github.com/MERZAK-X/LexicalAnalyser/wiki)
     * [Usage](https://github.com/MERZAK-X/LexicalAnalyser/wiki#usage)
-    * [Developers](https://github.com/MERZAK-X/LexicalAnalyser/wiki#developers)
+    * [Developer](https://github.com/MERZAK-X/LexicalAnalyser/wiki#developer)
   * [DFSA](https://github.com/MERZAK-X/LexicalAnalyser/wiki/Deterministic-Finite-State-Automaton)
     * [Automaton](https://github.com/MERZAK-X/LexicalAnalyser/wiki/Deterministic-Finite-State-Automaton#automaton)
     * [Automaton's file format](https://github.com/MERZAK-X/LexicalAnalyser/wiki/Deterministic-Finite-State-Automaton#automatons-file-format)
