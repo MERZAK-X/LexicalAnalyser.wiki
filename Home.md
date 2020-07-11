@@ -513,6 +513,6 @@ Documentation: https://git.io/JfNf4
 
 Copyright (C) 2020 "NUL-X"
 ```
-#### Developers
+#### Developer
 
 [![MERZAK-X](https://badgen.net/badge/Developer/MERZAK-X/black?icon=github)](https://github.com/MERZAK-X)
